@@ -5,8 +5,10 @@
 package visitapapa;
 
 /**
- *
- * @author Pacoep
+ * 
+ *@author Raquel Gonzalez
+ *@version v1.0
+ *@see <a> href https://github.com/PacoIESJM/ExamenEntornosPapa.git URL del proyecto de GitHub </a>
  */
 public enum Especialidad {
     PROTOCOLO,

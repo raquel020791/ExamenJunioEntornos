@@ -7,5 +7,11 @@ c. ¿Cuántos commits más tiene la rama más evolucionada?
 Ahora mismo la rama 'ramaRGM', ya que hemos hecho un commit con una prueba de conexión de Git con NetBeans, si no hubiéramos hecho esto, sería 'ramaPaco'.
 
 6. ¿Qué se hizo en la revisión que tiene como texto "Cambios en coordinador"?
+ src/visitapapa/CoordinadorEvento.java | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 
-8. Carpeta JavaDoc
+
+8. Carpeta JavaDoc:
+Haciendo un git status veo que la carpeta de JavaDoc no se está teniendo en cuenta. Abro el fichero .gitignore y veo que se están excluyendo la ruta '/dist/'.
+La documentación de javadoc está en la carpeta /dist/javadoc/. Edito el fichero y elimino del listado de carpetas excluidas /dist/. Ahora cuando hago git git status veo que
+si que está pendiente de subir dist/.
