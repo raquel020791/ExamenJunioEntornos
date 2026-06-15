@@ -15,3 +15,5 @@ Ahora mismo la rama 'ramaRGM', ya que hemos hecho un commit con una prueba de co
 Haciendo un git status veo que la carpeta de JavaDoc no se está teniendo en cuenta. Abro el fichero .gitignore y veo que se están excluyendo la ruta '/dist/'.
 La documentación de javadoc está en la carpeta /dist/javadoc/. Edito el fichero y elimino del listado de carpetas excluidas /dist/. Ahora cuando hago git git status veo que
 si que está pendiente de subir dist/.
+
+URL GitHub: https://github.com/raquel020791/ExamenJunioEntornos
