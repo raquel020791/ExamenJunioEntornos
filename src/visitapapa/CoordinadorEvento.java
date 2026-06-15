@@ -10,7 +10,10 @@ package visitapapa;
  * @author Pacoep
  */
 
-
+/**
+ * 
+ * @author Raquel González Muñoz
+ */
 public class CoordinadorEvento {
 
     private String nombre;

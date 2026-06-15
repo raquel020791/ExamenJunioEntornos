@@ -1,0 +1,11 @@
+4. Inspeccionar el proyecto:
+a. ¿Cuántas ramas hay? 
+Hay un total de 5 ramas en el proyecto, 2 locales y 3 remotas
+b. ¿Cuál es la rama principal?
+Es la rama 'main', es a la que apunta el HEAD
+c. ¿Cuántos commits más tiene la rama más evolucionada?
+Ahora mismo la rama 'ramaRGM', ya que hemos hecho un commit con una prueba de conexión de Git con NetBeans, si no hubiéramos hecho esto, sería 'ramaPaco'.
+
+6. ¿Qué se hizo en la revisión que tiene como texto "Cambios en coordinador"?
+
+8. Carpeta JavaDoc
